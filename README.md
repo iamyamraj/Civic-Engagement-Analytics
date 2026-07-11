@@ -3,6 +3,8 @@
 **A Big Data Analytics & Spatial Geospatial Project**<br>
 *Architected & Engineered by **Kuldeep Singh***
 
+Project Link: https://civic-engagement-analytics.streamlit.app/
+
 ---
 
 ## 📖 Overview
