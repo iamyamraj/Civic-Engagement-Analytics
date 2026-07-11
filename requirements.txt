@@ -6,6 +6,3 @@ geopandas
 plotly
 openpyxl
 xlrd
-fiona
-pyproj
-rtree
